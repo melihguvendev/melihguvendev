@@ -4,6 +4,13 @@
 
 I take LLM features from a customer's problem to production: the pipeline, the integrations around it, and the evals that keep it honest.
 
+### 🚀 Latest open source
+
+| Project | What it is |
+| --- | --- |
+| 🔊 [**CoSpeaker**](https://github.com/melihguvendev/CoSpeaker) | One speaker, shared by the Windows and Mac computers on your network. A small encrypted tray app written in Rust. [Screens](https://melihguvendev.github.io/CoSpeaker/) · [Download](https://github.com/melihguvendev/CoSpeaker/releases/latest) |
+| 🗺️ [**planpeek**](https://github.com/melihguvendev/planpeek) | A Claude Code mod that keeps the plan beside the chat: when Claude asks about a step, it opens the plan with that step framed in place. [Install](https://github.com/melihguvendev/planpeek#install) |
+
 ### 🛠️ What I work on
 
 - 🔌 **MCP servers in production:** OAuth 2.1, Streamable HTTP, multi-tenant isolation, and the stateless 2026-07-28 protocol revision
